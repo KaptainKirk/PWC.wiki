@@ -2,7 +2,7 @@ Welcome to the PWC wiki!
 
 Here we implement the native **HTML Help Workshop** to create useful help files for PWC. This is the standard Windows help dialog one sees when they ask for help. 
 
-We convert standard (Word) files to HTML by saving it in Word as .HTML web page. Next, use HTML Help Workshop to assemble these individual pages (sections), with the appropriate tags/attributes. Then we combine into a .chm help file which has tagged sections. 
+We convert standard existing Word help files to HTML, breaking it into sections (representing tabs). HTML Help Workshop is then used to collate these individual HTML files, with the appropriate tags/attributes. We end up with a standalone .chm help file with embedded tagged sections, indexes, etc. 
 
 In Visual Studio code, we reference the named sections and associate it with the correct event that indicates where the user is when they launch help. We want to make sure multiple help screens are not launched (TBD).
 
